@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sithum Pathirana — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise-overlay" aria-hidden="true"></div>
+
+
+<header class="nav" id="nav">
+  <a href="#hero" class="nav-logo">SKSP<span class="dot">.</span></a>
+  <nav class="nav-links">
+    <a href="#about">about</a>
+    <a href="#education">education</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="orbit-wrap" aria-hidden="true">
+      <div class="orbit-system">
+        <div class="nucleus"></div>
+        <div class="orbit orbit-1"><div class="electron"></div></div>
+        <div class="orbit orbit-2"><div class="electron"></div></div>
+        <div class="orbit orbit-3"><div class="electron"></div></div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <img src="assets/profile.jpg" alt="Sithum Kaushan Senarath Pathirana" class="hero-avatar">
+      <p class="terminal-line">
+        <span class="prompt">sithum pathirana</span><span class="colon">:</span><span class="path">~</span><span class="colon">$</span>
+        <span id="typed"></span><span class="cursor">▌</span>
+      </p>
+      <h1 class="hero-title">
+        Sithum Kaushan<br>Senarath Pathirana
+      </h1>
+      <p class="hero-subtitle">
+        Undergraduate, Faculty of Applied Sciences — University of Sri Jayewardenepura.
+        
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll down">scroll<span></span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="eyebrow">// 01 — about</span>
+      <h2>Two systems, one logic.</h2>
+    </div>
+    <div class="about-top">
+      <div class="about-photo-wrap">
+        <img src="assets/profile.jpg" alt="Sithum Kaushan Senarath Pathirana" class="about-photo">
+      </div>
+      <p class="about-text">
+        I am an undergraduate student at the University of Sri Jayewardenepura, Faculty of Applied Sciences,
+        with a strong interest in developing my academic and professional skills. In addition to my studies,
+        I am actively involved in volunteer work through the <strong>Sasnaka Sansada Foundation</strong> and
+        engaged with the <strong>IEEE community</strong>. These experiences have helped me improve my teamwork,
+        communication, and leadership skills while contributing to meaningful initiatives. I am passionate
+        about continuous learning and self-development, and I am currently focused on building my knowledge
+        and practical experience in my field. I am open to connecting with professionals, exploring new
+        opportunities, and gaining experience that will support my future career growth.
+      </p>
+    </div>
+    <div class="about-grid">
+      <div class="about-stat-card">
+        <span class="stat-label">currently</span>
+        <span class="stat-value">Undergraduate</span>
+        <span class="stat-sub">Faculty of Applied Sciences</span>
+      </div>
+      <div class="about-stat-card">
+        <span class="stat-label">involved with</span>
+        <span class="stat-value">Sasnaka Sansada Fdn.</span>
+        <span class="stat-sub">Volunteer Work</span>
+      </div>
+      <div class="about-stat-card">
+        <span class="stat-label">community</span>
+        <span class="stat-value">IEEE</span>
+        <span class="stat-sub">Member &amp; Contributor</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-head">
+      <span class="eyebrow">// 02 — education</span>
+      <h2>Academic record.</h2>
+    </div>
+    <ul class="timeline">
+      <li class="timeline-item">
+        <span class="timeline-marker"></span>
+        <div class="timeline-body">
+          <h3>BSc (Hons) Physical Sciences</h3>
+          <span class="timeline-meta">University of Sri Jayewardenepura · Faculty of Applied Sciences · Undergraduate</span>
+          <p>Coursework spanning core physical science disciplines alongside applied computing — currently
+            sharpening web development and CI/CD practices through hands-on coursework.</p>
+        </div>
+      </li>
+      <li class="timeline-item">
+        <span class="timeline-marker"></span>
+        <div class="timeline-body">
+          <h3>Advanced Level — Physical Science Stream</h3>
+          <span class="timeline-meta">Sri Lanka</span>
+          <p>Built the foundation in Physics, Chemistry and Mathematics that led to university entrance in the
+            physical sciences.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <span class="eyebrow">// 03 — skills</span>
+      <h2>Toolkit.</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>HTML5</h3>
+        <div class="bar"><span style="width:85%"></span></div>
+      </div>
+      <div class="skill-card">
+        <h3>CSS3</h3>
+        <div class="bar"><span style="width:80%"></span></div>
+      </div>
+      <div class="skill-card">
+        <h3>JavaScript</h3>
+        <div class="bar"><span style="width:70%"></span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Git &amp; GitHub</h3>
+        <div class="bar"><span style="width:75%"></span></div>
+      </div>
+      <div class="skill-card">
+        <h3>CI/CD (GitHub Actions)</h3>
+        <div class="bar"><span style="width:65%"></span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Scientific Computing</h3>
+        <div class="bar"><span style="width:60%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-head">
+      <span class="eyebrow">// 04 — projects</span>
+      <h2>Things I've built.</h2>
+    </div>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-index">01</div>
+        <h3>Personal Portfolio Website</h3>
+        <p>This site — built with HTML, CSS and vanilla JavaScript, deployed automatically to GitHub Pages
+          through a GitHub Actions CI/CD pipeline.</p>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>GitHub Actions</span></div>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener">Repository →</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-index">02</div>
+        <h3>Project Title Two</h3>
+        <p>Replace this with a real project — e.g. a physics simulation, a calculator, or a small data tool you
+          built for coursework.</p>
+        <div class="project-tags"><span>Python</span><span>Data</span></div>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener">Repository →</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-index">03</div>
+        <h3>Project Title Three</h3>
+        <p>Replace this with another project of yours — describe the problem it solves and what you learned
+          building it.</p>
+        <div class="project-tags"><span>JavaScript</span><span>API</span></div>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener">Repository →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-head">
+      <span class="eyebrow">// 05 — contact</span>
+      <h2>Let's talk.</h2>
+    </div>
+    <div class="contact-grid">
+      <p class="contact-text">
+        Open to internships, collaborations, and interesting conversations about physics or code.
+        Reach out through any of the channels below.
+      </p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="sithumpathirana16@gmail.com">sithumpathirana16@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/sithum-pathirana-6942a8320" target="_blank" rel="noopener">linkedin.com/in/sithum-pathirana</a>
+        </li>
+        <li>
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/sithumpathirana16-stack" target="_blank" rel="noopener">github.com/sithumpathirana-stack</a>
+        </li>
+        <li>
+          <span class="contact-label">Location</span>
+          <span>Colombo</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Sithum Kaushan Senarath Pathirana. Built with HTML, CSS &amp; JS — deployed via GitHub Actions.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
